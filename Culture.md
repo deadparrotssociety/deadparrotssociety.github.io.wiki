@@ -1,0 +1,1 @@
+Bond with your teammates, don't be mean
