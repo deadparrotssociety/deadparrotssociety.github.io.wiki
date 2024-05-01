@@ -20,7 +20,7 @@
 
 ***
 
-### Resources for Running an Improv club:
+### Resources for Running an Improv Club:
 1. [How to run an open Improv practice](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Running-an-Open-Practice)
 2. [How to build a performance team](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Building-a-Performance-Team)
 3. [How to host an improv festival](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/How-to-Host-an-Improv-Festival)
