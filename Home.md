@@ -27,4 +27,5 @@
 4. How to build your club's culture
 5. WWU specific logistics
 
+[Test Link](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Test)
 ***
