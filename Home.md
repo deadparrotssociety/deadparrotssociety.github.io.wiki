@@ -7,7 +7,7 @@
 ### Resources for Learning Improv:
 1. [How to get started](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Getting-Started)
 2. [How to grow](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Growing-as-an-Improvisor)
-3. How to become an elite improvisor
+3. [How to become an elite improvisor](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Elite-Status)
 
 ***
 
