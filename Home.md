@@ -5,7 +5,7 @@
 ***
 
 ### Resources for Learning Improv:
-1. How to get started
+1. [How to get started](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Getting-Started)
 2. How to grow
 3. How to become an elite improvisor
 
@@ -27,5 +27,4 @@
 4. How to build your club's culture
 5. WWU specific logistics
 
-[Test Link](https://github.com/deadparrotssociety/deadparrotssociety.github.io/wiki/Test)
 ***
